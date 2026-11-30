@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Events | Event Registration</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/app.js" defer></script>
+  <script src="/js/events.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">Campus<span>Events</span></a>
+    <nav><a href="/">Home</a><a href="#events">Events</a><a href="/dashboard.html" id="dashboardLink" hidden>Dashboard</a></nav>
+    <div class="nav-actions"><a class="btn btn-light" href="/login.html" id="loginLink">Log in</a><a class="btn btn-primary" href="/register.html" id="registerLink">Create account</a><button class="btn btn-light" id="logoutBtn" hidden>Log out</button></div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow">DISCOVER · CONNECT · PARTICIPATE</p><h1>Find your next<br><span>campus experience.</span></h1><p class="lead">Explore upcoming events, reserve your seat, and make every moment count.</p><a class="btn btn-primary" href="#events">Explore events <span aria-hidden="true">→</span></a></div>
+      <div class="hero-note"><div class="note-icon">✦</div><strong>Something worth<br>showing up for.</strong><p>Talks, workshops, culture and more — all in one place.</p></div>
+    </section>
+    <section class="section" id="events"><div class="section-heading"><div><p class="eyebrow">WHAT'S HAPPENING</p><h2>Upcoming events</h2></div><p class="muted">Choose an event and save your seat.</p></div><div id="eventGrid" class="event-grid"><p>Loading events...</p></div></section>
+  </main>
+  <footer>© <span id="year"></span> CampusEvents · Made for campus communities</footer>
+</body></html>
